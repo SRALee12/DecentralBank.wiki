@@ -79,13 +79,20 @@ Cons: Psychological feeling of never-ending dilution of credit tokens since they
 
 (on-chain collateral based)
 
-A loan system proposed most notably by MakerDAO where individuals lock up a larger than par value of assets in the pegged denominated price and create a stable token of lesser quantity which is floated at the desired price due to  
+A loan system proposed most notably by MakerDAO where individuals lock up a larger than par value of assets in the pegged denominated price and create a stable token of lesser quantity which is floated at the desired price due to the collateral being worth more.  
 
-Pros: Trustless by design. Entirely on-chain and auditable. 
+Pros: Trustless by design. Entirely on-chain and auditable. Multi-collateral systems can protect against black swan events in a single collateral type. 
 
-Cons: Overcollateralized positions are not efficient. The system is fundamentally The collateral remains locked up and cannot be used for anything useful (such as market making, other loan derivatives etc). Each collateral requires its own price feed/discovery mechanism. 
+Cons: Overcollateralized positions are not efficient. The system is fundamentally prone to black swan events where the collateral can collapse and become under-collateralized. Also, the collateral remains locked up and cannot be used for anything useful (such as market making, other loan derivatives etc). Each collateral requires its own price feed/discovery mechanism. 
 
-**Transaction fee burn/sinks**
+**Transaction fee burn/sinks and stability fee sinks**
 
-**Stability fee sinks**
+(transaction throughput contraction in supply) 
 
+This is a fundamental stability method that can be used within any system but is the least useful alone. Essentially transaction fees are used to burn some circulating stable token instead of completely reward consensus participants. This is a simple burn fee placed into any of the above systems to further allow contractionary monetary policy. 
+
+Pros: Extremely simple. Can compliment other stability mechanisms. Stability fees can be dynamically adjusted depending on need. 
+
+Cons: Cannot be used alone, only in complimentary systems.  
+
+Source: N/A (general principle) 
