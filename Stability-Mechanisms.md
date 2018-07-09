@@ -24,6 +24,8 @@ Pros: No other mechanism or second token is needed to keep stability to a pegged
 
 Cons: Requires trust to create IOU tokens of off-chain assets.
 
+Source: https://tether.to/wp-content/uploads/2016/06/TetherWhitePaper.pdf
+
 **Seigniorage Share/Seigniorage Equity**
 
 (two-token, expansionary/retractionary cycle)
@@ -33,6 +35,8 @@ The first proposal for an asset-less stability mechanism. A seigniorage share re
 Pros: Does not require assets for stability mechanism. 
 
 Cons: A seigniorage share only represents future growth (ie: future issuance) of more stable tokens and nothing else. It does not represent any other network asset or metric. Share holders get diluted as more is printed during expansionary cycles. 
+
+Source: https://bravenewcoin.com/assets/Whitepapers/A-Note-on-Cryptocurrency-Stabilisation-Seigniorage-Shares.pdf
 
 **Basis Bond**
 
