@@ -62,7 +62,7 @@ Source: https://github.com/SRALee12/DecentralBank/blob/master/decentralbank.md
 
 (Market making)
 
-A market making method proposed by the decentral bank system where participants deposit funds (such as ETH) into the bank and are paid interest in the stable currency token. The bank then uses the deposited funds to place market making orders for the stable token at the stability price range. Interest rates can be adjusted to incentivize more deposits for more market making orders. 
+A market making method proposed by the decentral bank system where participants deposit funds (such as ETH) into the bank and are paid interest in the stable currency token per block that the funds stay deposited. The bank then uses the deposited funds to place market making orders for the stable token at the stability price range. Interest rates can be adjusted to incentivize more deposits for more market making orders. On the other end of the market, participants can buy the stable token directly from the market maker smart contract at the same pegged price range in the supported asset class (ex: ETH).
 
 Pros: No on-chain identity layer required for using this bank service and earning interest (unlike other loan based options). The more funds in the bank, the larger endowment for market making and more difficult to break the currency stability. Interest rates can be increased to incentivize more deposits. 
 
