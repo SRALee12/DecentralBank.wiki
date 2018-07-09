@@ -1,7 +1,6 @@
 This is an exhaustive list of cryptoeconomic mechanisms currently used for stability in tokenized units of account. 
 
 ```
-
 **Stability Mechanism Name**
 
 (type of mechanism)
@@ -45,6 +44,8 @@ Pros: A very simple mechanism modeled after seigniorage shares with an expiry da
 
 Cons: Doesn't behave similar to a classical "bond" in traditional banking. Secondly, because of the first in first out queue, bond tokens are not fungible so creating a market on exchanges for bond tokens becomes unnecessariy difficult. 
 
+Source: https://basis.io/basis_whitepaper_en.pdf
+
 **Decentral Bank Coupon Bond**
 
 (two-token, expansionary/retractionary cycle)
@@ -54,6 +55,8 @@ A token proposed in the decentral bank system which is auctioned off to retract 
 Pros: Behaves as a classical bond in traditional banking. Pays out at even intervals independent of future stable token expansions. All bonds with same coupon rate and same maturity date are fungible. 
 
 Cons: Decentral bonds pay out even if stable tokens don't need to expand, meaning new bonds have to be printed again to subsidize older bond holders if the supply of the stable currency needs to remain low. 
+
+Source: https://github.com/SRALee12/DecentralBank/blob/master/decentralbank.md
 
 **Decentral Market Making**
 
@@ -65,6 +68,8 @@ Pros: No on-chain identity layer required for using this bank service and earnin
 
 Cons: This method is essentially a classical fractional reserve - although it is publicly auditable. A bank run is possible if majority of depositors want their funds back. Some kind of insurance for depositors would be preferable such as insuring all deposits in the stable currency in case of a bank run.  
 
+Source: https://github.com/SRALee12/DecentralBank/blob/master/decentralbank.md
+
 **Carbon Credit**
 
 (two-token, expansionary/retractionary cycle)
@@ -75,6 +80,8 @@ Pros: Even more simple than seigniorage shares and basis bonds.
 
 Cons: Psychological feeling of never-ending dilution of credit tokens since they are never taken out of circulation. 
 
+Source: https://www.carbon.money/whitepaper.pdf
+
 **Overcollaterized debt**
 
 (on-chain collateral based)
@@ -84,6 +91,8 @@ A loan system proposed most notably by MakerDAO where individuals lock up a larg
 Pros: Trustless by design. Entirely on-chain and auditable. Multi-collateral systems can protect against black swan events in a single collateral type. 
 
 Cons: Overcollateralized positions are not efficient. The system is fundamentally prone to black swan events where the collateral can collapse and become under-collateralized. Also, the collateral remains locked up and cannot be used for anything useful (such as market making, other loan derivatives etc). Each collateral requires its own price feed/discovery mechanism. 
+
+Source: https://makerdao.com/whitepaper/DaiDec17WP.pdf
 
 **Transaction fee burn/sinks and stability fee sinks**
 
