@@ -34,7 +34,7 @@ The first proposal for an asset-less stability mechanism. A seigniorage share re
 
 Pros: Does not require assets for stability mechanism. 
 
-Cons: A seigniorage share only represents future growth (ie: future issuance) of more stable tokens and nothing else. It does not represent any other network asset or metric. Share holders get diluted as more is printed during expansionary cycles. 
+Cons: A seigniorage share only represents future growth (ie: future issuance) of more stable tokens and nothing else. It does not represent any other network asset or metric. Share holders get diluted as more is printed during expansionary cycles. As Vitalik has described before (although not labeled it a con) "The value of the [shares] is proportional to the expected total future increase in the supply of stable-coins, adjusted by some discounting factor."
 
 Source: https://bravenewcoin.com/assets/Whitepapers/A-Note-on-Cryptocurrency-Stabilisation-Seigniorage-Shares.pdf
 
