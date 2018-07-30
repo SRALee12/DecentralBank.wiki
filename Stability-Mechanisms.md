@@ -28,7 +28,7 @@ Source: https://tether.to/wp-content/uploads/2016/06/TetherWhitePaper.pdf
 
 **Seigniorage Share/Seigniorage Equity**
 
-(two-token, expansionary/retractionary cycle)
+(two-token vol-coin stable-coin, expansionary/retractionary cycle)
 
 The first proposal for an asset-less stability mechanism. A seigniorage share represents equity in the future growth (future seigniorage) of the network that issues the stable tokens. During expansionary cycles, the share token holders can exchange their shares for stable tokens in an open auction. 
 
@@ -40,7 +40,7 @@ Source: https://bravenewcoin.com/assets/Whitepapers/A-Note-on-Cryptocurrency-Sta
 
 **Basis Bond**
 
-(two-token, expansionary/retractionary cycle) *note: basis has a 3rd token in the system but does not serve any role as a stability mechanism, so Basis Bonds are labeled as "two-token" mechanism.*
+(two-token vol-coin stable-coin, expansionary/retractionary cycle) *note: basis has a 3rd token in the system but does not serve any role as a stability mechanism, so Basis Bonds are labeled as "two-token" mechanism.*
 
 A token proposed in the basis.io system which is auctioned off to retract supply of the stable token. The "bond token" pays back exactly 1 stable token during an expansionary cycle. Bond token holders are paid out in a first in first out queue during expansionary cycles. Basis bonds expire in 5 years if not paid back. 
 
@@ -52,7 +52,7 @@ Source: https://basis.io/basis_whitepaper_en.pdf
 
 **Decentral Bank Coupon Bond**
 
-(two-token, expansionary/retractionary cycle)
+(two-token vol-coin stable-coin, expansionary/retractionary cycle)
 
 A token proposed in the decentral bank system which is auctioned off to retract supply of the stable currency token. It pays the holder stable tokens at the coupon rate of the bond at even intervals until maturity date/block height.
 
@@ -76,7 +76,7 @@ Source: https://github.com/SRALee12/DecentralBank/blob/master/decentralbank.md
 
 **Carbon Credit**
 
-(two-token, expansionary/retractionary cycle)
+(two-token vol-coin stable-coin, expansionary/retractionary cycle)
 
 A token proposed in the carbon.money system which is auctioned off to retract supply of the stable token. Carbon credits are never removed from circulation (unlike Basis bonds and seigniorage shares). During expansionary cycles, the stable token is simply paid to carbon credit holders pro rata as a de facto dividend. 
 
