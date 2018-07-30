@@ -38,6 +38,8 @@ Cons: A seigniorage share only represents future growth (ie: future issuance) of
 
 Source: https://bravenewcoin.com/assets/Whitepapers/A-Note-on-Cryptocurrency-Stabilisation-Seigniorage-Shares.pdf
 
+https://blog.ethereum.org/2014/11/11/search-stable-cryptocurrency/
+
 **Basis Bond**
 
 (two-token vol-coin stable-coin, expansionary/retractionary cycle) *note: basis has a 3rd token in the system but does not serve any role as a stability mechanism, so Basis Bonds are labeled as "two-token" mechanism.*
