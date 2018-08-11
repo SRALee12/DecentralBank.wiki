@@ -88,6 +88,20 @@ Cons: Psychological feeling of never-ending dilution of credit tokens since they
 
 Source: https://www.carbon.money/whitepaper.pdf
 
+**BitAssets/BitUSD**
+
+(two-token vol-coin stable-coin)
+
+First proposed by the BitShares system. The stable token is essentially a "contract for difference" that is over-collateralized with the volatile asset token, usually by 2x. 
+
+Pros: Using SchellingDollar proposed by Vitalik Buterin solves the problem of discouraging holding of the stable token when supply is too high and encourage holding if supply is too low through interest rate targeting. 
+
+Cons: BitAssets do not have an internal mechanism for encouraging/discouraging holding the stable asset under different market conditions (a condition addressed above). 
+
+Source: https://bitshares.org/technology/price-stable-cryptocurrencies/
+
+https://blog.ethereum.org/2014/11/11/search-stable-cryptocurrency/
+
 **Overcollaterized debt**
 
 (on-chain collateral based)
